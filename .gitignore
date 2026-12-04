@@ -1,0 +1,9 @@
+rom/*
+!rom/.gitkeep
+obra/
+juego/
+/third_party/
+__pycache__/
+*.o
+*.exe
+faltantes.txt
